@@ -1,0 +1,9 @@
+{
+  "name": "flexlist",
+  "version": "1.0.0",
+  "description": "Give your AI a real database: read and write typed rows in your FlexList lists.",
+  "author": { "name": "FlexList", "email": "hello@flexlist.io" },
+  "homepage": "https://flexlist.io/mcp",
+  "keywords": ["database", "lists", "tracker", "mcp"],
+  "logo": "assets/logo.png"
+}

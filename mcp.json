@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "flexlist": {
+      "url": "https://flexlist.io/api/mcp"
+    }
+  }
+}
